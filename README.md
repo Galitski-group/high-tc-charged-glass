@@ -81,6 +81,6 @@ The programs are released under the MIT licence, see `LICENSE`.
 
 V. Galitski, "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors" (2026).
 
-arXiv identifier: to be added when the paper is posted.
+The paper will appear first on PubPhys and then on arXiv. Links and identifiers will be added here when it is posted.
 
 Citation data in machine-readable form: `CITATION.cff`.
