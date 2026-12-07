@@ -1,0 +1,138 @@
+{
+ "WB1": {
+  "tw_0.3_meV": {
+   "one": 1528,
+   "two": 5030,
+   "three": 1938,
+   "sum": 0.3507405383594037,
+   "three_containing_two": 29,
+   "two_containing_one": 17,
+   "three_containing_one": 1,
+   "three_containing_any_smaller": 30,
+   "sum_without_contained": 0.34880023641697294
+  },
+  "tw_1_meV": {
+   "one": 1277,
+   "two": 5308,
+   "three": 2794,
+   "sum": 0.26840371185726497,
+   "three_containing_two": 42,
+   "two_containing_one": 11,
+   "three_containing_one": 1,
+   "three_containing_any_smaller": 43,
+   "sum_without_contained": 0.2668583658246077
+  },
+  "tw_3_meV": {
+   "one": 438,
+   "two": 883,
+   "three": 1716,
+   "sum": 0.08691140557740844,
+   "three_containing_two": 3,
+   "two_containing_one": 0,
+   "three_containing_one": 2,
+   "three_containing_any_smaller": 5,
+   "sum_without_contained": 0.08676831798179202
+  },
+  "tw_10_meV": {
+   "one": 184,
+   "two": 410,
+   "three": 645,
+   "sum": 0.035457106193746805,
+   "three_containing_two": 2,
+   "two_containing_one": 2,
+   "three_containing_one": 1,
+   "three_containing_any_smaller": 3,
+   "sum_without_contained": 0.035314018598130395
+  },
+  "tw_30_meV": {
+   "one": 78,
+   "two": 193,
+   "three": 281,
+   "sum": 0.015796870556051845,
+   "three_containing_two": 0,
+   "two_containing_one": 1,
+   "three_containing_one": 0,
+   "three_containing_any_smaller": 0,
+   "sum_without_contained": 0.015768253036928564
+  },
+  "tw_61_meV": {
+   "one": 32,
+   "two": 43,
+   "three": 56,
+   "sum": 0.0037488950051499854,
+   "three_containing_two": 0,
+   "two_containing_one": 0,
+   "three_containing_one": 0,
+   "three_containing_any_smaller": 0,
+   "sum_without_contained": 0.0037488950051499854
+  }
+ },
+ "WT1": {
+  "tw_0.3_meV": {
+   "one": 10827,
+   "two": 22404,
+   "three": 11292,
+   "sum": 1.8380439017626804,
+   "three_containing_two": 972,
+   "two_containing_one": 907,
+   "three_containing_one": 353,
+   "three_containing_any_smaller": 1272,
+   "sum_without_contained": 1.7480882010699847
+  },
+  "tw_1_meV": {
+   "one": 11249,
+   "two": 16501,
+   "three": 15805,
+   "sum": 1.246436045414562,
+   "three_containing_two": 1053,
+   "two_containing_one": 1231,
+   "three_containing_one": 475,
+   "three_containing_any_smaller": 1452,
+   "sum_without_contained": 1.1696552416067953
+  },
+  "tw_3_meV": {
+   "one": 8341,
+   "two": 15710,
+   "three": 14535,
+   "sum": 1.104235592890972,
+   "three_containing_two": 724,
+   "two_containing_one": 567,
+   "three_containing_one": 234,
+   "three_containing_any_smaller": 899,
+   "sum_without_contained": 1.0622823098562402
+  },
+  "tw_10_meV": {
+   "one": 10533,
+   "two": 8772,
+   "three": 9294,
+   "sum": 0.8184324294067513,
+   "three_containing_two": 308,
+   "two_containing_one": 621,
+   "three_containing_one": 167,
+   "three_containing_any_smaller": 453,
+   "sum_without_contained": 0.7876972138683461
+  },
+  "tw_30_meV": {
+   "one": 1145,
+   "two": 1225,
+   "three": 68,
+   "sum": 0.06976951162256233,
+   "three_containing_two": 0,
+   "two_containing_one": 16,
+   "three_containing_one": 0,
+   "three_containing_any_smaller": 0,
+   "sum_without_contained": 0.06931163131658981
+  },
+  "tw_61_meV": {
+   "one": 74,
+   "two": 63,
+   "three": 0,
+   "sum": 0.0039206001198896796,
+   "three_containing_two": 0,
+   "two_containing_one": 0,
+   "three_containing_one": 0,
+   "three_containing_any_smaller": 0,
+   "sum_without_contained": 0.0039206001198896796
+  }
+ }
+}

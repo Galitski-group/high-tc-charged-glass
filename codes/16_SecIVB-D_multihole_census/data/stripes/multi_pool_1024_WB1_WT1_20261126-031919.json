@@ -1,0 +1,756 @@
+{
+ "WB1": {
+  "label": "switch, with the wall term",
+  "samples": 1024,
+  "ncu": 40960000,
+  "blocks": 8,
+  "files": [
+   "results/WB1q3/multi3/multi_numbers_WB1q3_20261126-024702.json",
+   "results/WB1xq3/multi3/multi_numbers_WB1xq3_b129_20261126-031101.json",
+   "results/WB1xq3/multi3/multi_numbers_WB1xq3_b257_20261126-031105.json",
+   "results/WB1xq3/multi3/multi_numbers_WB1xq3_b385_20261126-031210.json",
+   "results/WB1xq3/multi3/multi_numbers_WB1xq3_b513_20261126-031112.json",
+   "results/WB1xq3/multi3/multi_numbers_WB1xq3_b641_20261126-031110.json",
+   "results/WB1xq3/multi3/multi_numbers_WB1xq3_b769_20261126-031209.json",
+   "results/WB1xq3/multi3/multi_numbers_WB1xq3_b897_20261126-031718.json"
+  ],
+  "table": [
+   "table=tables.bin",
+   "md5=47c76fe94c761c3051ce803f00e4422f"
+  ],
+  "cuts": {
+   "R2_a": 99.0,
+   "R3_a": 12.0,
+   "dmax": 1500,
+   "joint_moves_below_K": 1000.0,
+   "all_joint_moves_binned_below_K": 316.228,
+   "list_n23_below_K": 600.0,
+   "list_n1_below_K": 100.0,
+   "quantum_list_below_K": 100.0,
+   "lam_eV": 0.37,
+   "tw_meV": [
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    61.0
+   ],
+   "class_rule": "m > n - 0.7",
+   "all_move_rule": "moved charge of every hole of the group above 0.5"
+  },
+  "classical": {
+   "n1_pass_rule": {
+    "count": 42813,
+    "density": 1.2252018462250864,
+    "error": 0.0059213374556959025
+   },
+   "n2_pass_rule_local": {
+    "count": 9529,
+    "density": 0.2726963397257573,
+    "error": 0.0027935448299518935
+   },
+   "n3_pass_rule_local": {
+    "count": 4283,
+    "density": 0.12256883440501821,
+    "error": 0.0018728630389070189
+   },
+   "n2_pass_rule": {
+    "count": 9565,
+    "density": 0.2737265704141955,
+    "error": 0.002798816779172714
+   },
+   "n3_pass_rule": {
+    "count": 4336,
+    "density": 0.12408556291855219,
+    "error": 0.0018844152859030093
+   },
+   "n2_pass_rule_eps_negative": {
+    "count": 0,
+    "density": 0.0,
+    "error": 0.0
+   },
+   "n3_pass_rule_eps_negative": {
+    "count": 0,
+    "density": 0.0,
+    "error": 0.0
+   }
+  },
+  "quantum": {
+   "tw_0.3_meV": {
+    "window_K": [
+     0.1,
+     6.962711084740487
+    ],
+    "one": {
+     "count": 1528,
+     "density": 0.06308045463902646,
+     "error": 0.0016137384155229355
+    },
+    "one_full_window": {
+     "count": 29871,
+     "density": 0.8548339137315665,
+     "error": 0.004946031325562281
+    },
+    "two": {
+     "count": 5030,
+     "density": 0.20765359086014604,
+     "error": 0.0029278946967558174
+    },
+    "two_total_rule": {
+     "count": 4436,
+     "density": 0.18313147694942503,
+     "error": 0.002749585502399227
+    },
+    "two_block_shifts": {
+     "count": 666,
+     "density": 0.027494491354444782,
+     "error": 0.0010653898994721865
+    },
+    "three": {
+     "count": 1938,
+     "density": 0.08000649286023122,
+     "error": 0.0018173908905396853
+    },
+    "three_total_rule": {
+     "count": 1203,
+     "density": 0.04966347312221783,
+     "error": 0.0014318722557346102
+    },
+    "three_block_shifts": {
+     "count": 778,
+     "density": 0.0321181896002373,
+     "error": 0.0011514928854715106
+    },
+    "sum": 0.3507405383594037,
+    "sum_error": 0.003805210727153221
+   },
+   "tw_1_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 1277,
+     "density": 0.036544571920431534,
+     "error": 0.0010226509599003542
+    },
+    "one_full_window": {
+     "count": 1277,
+     "density": 0.036544571920431534,
+     "error": 0.0010226509599003542
+    },
+    "two": {
+     "count": 5308,
+     "density": 0.1519017915063826,
+     "error": 0.002084958614288243
+    },
+    "two_total_rule": {
+     "count": 4510,
+     "density": 0.1290650112460033,
+     "error": 0.0019218533834502436
+    },
+    "two_block_shifts": {
+     "count": 824,
+     "density": 0.02358083575758464,
+     "error": 0.0008214773388448754
+    },
+    "three": {
+     "count": 2794,
+     "density": 0.07995734843045083,
+     "error": 0.0015126734438587117
+    },
+    "three_total_rule": {
+     "count": 1786,
+     "density": 0.05111088915418224,
+     "error": 0.0012094076433435393
+    },
+    "three_block_shifts": {
+     "count": 1123,
+     "density": 0.03213747397544606,
+     "error": 0.0009590071824894304
+    },
+    "sum": 0.26840371185726497,
+    "sum_error": 0.002771470432249863
+   },
+   "tw_3_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 438,
+     "density": 0.012534473375997661,
+     "error": 0.0005989203048301887
+    },
+    "one_full_window": {
+     "count": 438,
+     "density": 0.012534473375997661,
+     "error": 0.0005989203048301887
+    },
+    "two": {
+     "count": 883,
+     "density": 0.025269269385858297,
+     "error": 0.0008503786214864368
+    },
+    "two_total_rule": {
+     "count": 727,
+     "density": 0.020804936402626255,
+     "error": 0.0007716123802537318
+    },
+    "two_block_shifts": {
+     "count": 187,
+     "density": 0.005351476076053796,
+     "error": 0.0003913386882794204
+    },
+    "three": {
+     "count": 1716,
+     "density": 0.049107662815552476,
+     "error": 0.0011854701513424005
+    },
+    "three_total_rule": {
+     "count": 842,
+     "density": 0.024095951101803723,
+     "error": 0.0008304013134921836
+    },
+    "three_block_shifts": {
+     "count": 897,
+     "density": 0.02566991465358425,
+     "error": 0.0008570935033541979
+    },
+    "sum": 0.08691140557740842,
+    "sum_error": 0.0015770823729732168
+   },
+   "tw_10_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 184,
+     "density": 0.005265623518683949,
+     "error": 0.00038818691598499694
+    },
+    "one_full_window": {
+     "count": 184,
+     "density": 0.005265623518683949,
+     "error": 0.00038818691598499694
+    },
+    "two": {
+     "count": 410,
+     "density": 0.011733182840545755,
+     "error": 0.0005794605977254072
+    },
+    "two_total_rule": {
+     "count": 326,
+     "density": 0.009329311234190039,
+     "error": 0.000516702760445003
+    },
+    "two_block_shifts": {
+     "count": 111,
+     "density": 0.0031765446226843384,
+     "error": 0.00030150427274854447
+    },
+    "three": {
+     "count": 645,
+     "density": 0.018458299834517102,
+     "error": 0.0007267948462238655
+    },
+    "three_total_rule": {
+     "count": 51,
+     "density": 0.001459493475287399,
+     "error": 0.00020436996462137711
+    },
+    "three_block_shifts": {
+     "count": 594,
+     "density": 0.016998806359229703,
+     "error": 0.000697469473208849
+    },
+    "sum": 0.035457106193746805,
+    "sum_error": 0.0010073204130542582
+   },
+   "tw_30_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 78,
+     "density": 0.0022321664916160216,
+     "error": 0.0002527430854843937
+    },
+    "one_full_window": {
+     "count": 78,
+     "density": 0.0022321664916160216,
+     "error": 0.0002527430854843937
+    },
+    "two": {
+     "count": 193,
+     "density": 0.00552318119079349,
+     "error": 0.0003975672815372084
+    },
+    "two_total_rule": {
+     "count": 21,
+     "density": 0.0006009679015889289,
+     "error": 0.00013114194758428755
+    },
+    "two_block_shifts": {
+     "count": 172,
+     "density": 0.00492221328920456,
+     "error": 0.00037531524473792153
+    },
+    "three": {
+     "count": 281,
+     "density": 0.008041522873642334,
+     "error": 0.0004797170359876453
+    },
+    "three_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "three_block_shifts": {
+     "count": 281,
+     "density": 0.008041522873642334,
+     "error": 0.0004797170359876453
+    },
+    "sum": 0.015796870556051848,
+    "sum_error": 0.000672359461319486
+   },
+   "tw_61_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 32,
+     "density": 0.0009157606119450345,
+     "error": 0.00016188513466246912
+    },
+    "one_full_window": {
+     "count": 32,
+     "density": 0.0009157606119450345,
+     "error": 0.00016188513466246912
+    },
+    "two": {
+     "count": 43,
+     "density": 0.00123055332230114,
+     "error": 0.00018765762236896077
+    },
+    "two_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "two_block_shifts": {
+     "count": 43,
+     "density": 0.00123055332230114,
+     "error": 0.00018765762236896077
+    },
+    "three": {
+     "count": 56,
+     "density": 0.0016025810709038104,
+     "error": 0.0002141539036375477
+    },
+    "three_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "three_block_shifts": {
+     "count": 56,
+     "density": 0.0016025810709038104,
+     "error": 0.0002141539036375477
+    },
+    "sum": 0.003748895005149985,
+    "sum_error": 0.0003275424773995845
+   }
+  },
+  "skipped_three_hole_groups": [
+   28440,
+   4300800
+  ],
+  "checks": {
+   "formula": 1.5265566588595902e-16,
+   "lists": 0,
+   "negative_left": 0
+  }
+ },
+ "WT1": {
+  "label": "Thomas-Fermi, with the wall term",
+  "samples": 1024,
+  "ncu": 40960000,
+  "blocks": 8,
+  "files": [
+   "results/WT1q3/multi3/multi_numbers_WT1q3_20261126-024407.json",
+   "results/WT1xq3/multi3/multi_numbers_WT1xq3_b129_20261126-031151.json",
+   "results/WT1xq3/multi3/multi_numbers_WT1xq3_b257_20261126-031125.json",
+   "results/WT1xq3/multi3/multi_numbers_WT1xq3_b385_20261126-031115.json",
+   "results/WT1xq3/multi3/multi_numbers_WT1xq3_b513_20261126-031156.json",
+   "results/WT1xq3/multi3/multi_numbers_WT1xq3_b641_20261126-031116.json",
+   "results/WT1xq3/multi3/multi_numbers_WT1xq3_b769_20261126-031202.json",
+   "results/WT1xq3/multi3/multi_numbers_WT1xq3_b897_20261126-031733.json"
+  ],
+  "table": [
+   "table=tables.bin",
+   "md5=eac7979dde24fd0e8f5625376684f7a1"
+  ],
+  "cuts": {
+   "R2_a": 99.0,
+   "R3_a": 12.0,
+   "dmax": 1500,
+   "joint_moves_below_K": 1000.0,
+   "all_joint_moves_binned_below_K": 316.228,
+   "list_n23_below_K": 600.0,
+   "list_n1_below_K": 100.0,
+   "quantum_list_below_K": 100.0,
+   "lam_eV": 0.37,
+   "tw_meV": [
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    61.0
+   ],
+   "class_rule": "m > n - 0.7",
+   "all_move_rule": "moved charge of every hole of the group above 0.5"
+  },
+  "classical": {
+   "n1_pass_rule": {
+    "count": 195463,
+    "density": 5.593666140394134,
+    "error": 0.012652147949735095
+   },
+   "n2_pass_rule_local": {
+    "count": 18389,
+    "density": 0.5262475591580388,
+    "error": 0.003880708645052579
+   },
+   "n3_pass_rule_local": {
+    "count": 2545,
+    "density": 0.07283158616875353,
+    "error": 0.0014436964050531154
+   },
+   "n2_pass_rule": {
+    "count": 26411,
+    "density": 0.7558172975650096,
+    "error": 0.004650765094774648
+   },
+   "n3_pass_rule": {
+    "count": 3323,
+    "density": 0.09509601604666719,
+    "error": 0.0016496702875918757
+   },
+   "n2_pass_rule_eps_negative": {
+    "count": 0,
+    "density": 0.0,
+    "error": 0.0
+   },
+   "n3_pass_rule_eps_negative": {
+    "count": 0,
+    "density": 0.0,
+    "error": 0.0
+   }
+  },
+  "quantum": {
+   "tw_0.3_meV": {
+    "window_K": [
+     0.1,
+     6.962711084740487
+    ],
+    "one": {
+     "count": 10827,
+     "density": 0.44697125809996047,
+     "error": 0.00429561676720383
+    },
+    "one_full_window": {
+     "count": 142150,
+     "density": 4.067980343374583,
+     "error": 0.010789601719695624
+    },
+    "two": {
+     "count": 22404,
+     "density": 0.9249047812387101,
+     "error": 0.006179228319928658
+    },
+    "two_total_rule": {
+     "count": 13290,
+     "density": 0.5486513364873441,
+     "error": 0.00475919994595829
+    },
+    "two_block_shifts": {
+     "count": 9924,
+     "density": 0.4096926909932583,
+     "error": 0.004112584537406782
+    },
+    "three": {
+     "count": 11292,
+     "density": 0.46616786242400976,
+     "error": 0.004386891520418225
+    },
+    "three_total_rule": {
+     "count": 1222,
+     "density": 0.05044785050320049,
+     "error": 0.0014431353449658637
+    },
+    "three_block_shifts": {
+     "count": 10273,
+     "density": 0.4241004649913082,
+     "error": 0.004184273891630361
+    },
+    "sum": 1.8380439017626804,
+    "sum_error": 0.00871091288283888
+   },
+   "tw_1_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 11249,
+     "density": 0.32191847261780293,
+     "error": 0.003035211367644404
+    },
+    "one_full_window": {
+     "count": 11249,
+     "density": 0.32191847261780293,
+     "error": 0.003035211367644404
+    },
+    "two": {
+     "count": 16501,
+     "density": 0.4722176830532817,
+     "error": 0.0036760982814839655
+    },
+    "two_total_rule": {
+     "count": 2678,
+     "density": 0.07663771621215008,
+     "error": 0.001480939333418452
+    },
+    "two_block_shifts": {
+     "count": 13921,
+     "density": 0.3983844837152133,
+     "error": 0.0033765034549277564
+    },
+    "three": {
+     "count": 15805,
+     "density": 0.45229988974347723,
+     "error": 0.0035977355022558913
+    },
+    "three_total_rule": {
+     "count": 692,
+     "density": 0.01980332323331137,
+     "error": 0.000752809392431995
+    },
+    "three_block_shifts": {
+     "count": 15113,
+     "density": 0.4324965665101659,
+     "error": 0.0035180930577315066
+    },
+    "sum": 1.246436045414562,
+    "sum_error": 0.005972428933490931
+   },
+   "tw_3_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 8341,
+     "density": 0.2386987270072979,
+     "error": 0.002613611559668823
+    },
+    "one_full_window": {
+     "count": 8341,
+     "density": 0.2386987270072979,
+     "error": 0.002613611559668823
+    },
+    "two": {
+     "count": 15710,
+     "density": 0.44958122542676543,
+     "error": 0.0035869066500425076
+    },
+    "two_total_rule": {
+     "count": 526,
+     "density": 0.015052815058846506,
+     "error": 0.0006563339262949707
+    },
+    "two_block_shifts": {
+     "count": 15184,
+     "density": 0.4345284103679189,
+     "error": 0.0035263472734989375
+    },
+    "three": {
+     "count": 14535,
+     "density": 0.4159556404569087,
+     "error": 0.0034501620969474367
+    },
+    "three_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "three_block_shifts": {
+     "count": 14535,
+     "density": 0.4159556404569087,
+     "error": 0.0034501620969474367
+    },
+    "sum": 1.104235592890972,
+    "sum_error": 0.0056214307072280445
+   },
+   "tw_10_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 10533,
+     "density": 0.3014283289255328,
+     "error": 0.0029370275734704075
+    },
+    "one_full_window": {
+     "count": 10533,
+     "density": 0.3014283289255328,
+     "error": 0.0029370275734704075
+    },
+    "two": {
+     "count": 8772,
+     "density": 0.2510328777494326,
+     "error": 0.00268028695843691
+    },
+    "two_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "two_block_shifts": {
+     "count": 8772,
+     "density": 0.2510328777494326,
+     "error": 0.00268028695843691
+    },
+    "three": {
+     "count": 9294,
+     "density": 0.265971222731786,
+     "error": 0.00275888320752613
+    },
+    "three_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "three_block_shifts": {
+     "count": 9294,
+     "density": 0.265971222731786,
+     "error": 0.00275888320752613
+    },
+    "sum": 0.8184324294067514,
+    "sum_error": 0.004839577016606113
+   },
+   "tw_30_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 1145,
+     "density": 0.03276705939615827,
+     "error": 0.0009683552802991716
+    },
+    "one_full_window": {
+     "count": 1145,
+     "density": 0.03276705939615827,
+     "error": 0.0009683552802991716
+    },
+    "two": {
+     "count": 1225,
+     "density": 0.035056460926020855,
+     "error": 0.0010016131693148815
+    },
+    "two_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "two_block_shifts": {
+     "count": 1225,
+     "density": 0.035056460926020855,
+     "error": 0.0010016131693148815
+    },
+    "three": {
+     "count": 68,
+     "density": 0.0019459913003831983,
+     "error": 0.00023598610817685272
+    },
+    "three_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "three_block_shifts": {
+     "count": 68,
+     "density": 0.0019459913003831983,
+     "error": 0.00023598610817685272
+    },
+    "sum": 0.06976951162256231,
+    "sum_error": 0.0014130217029758411
+   },
+   "tw_61_meV": {
+    "window_K": [
+     0.1,
+     10.0
+    ],
+    "one": {
+     "count": 74,
+     "density": 0.0021176964151228923,
+     "error": 0.00024617720783428715
+    },
+    "one_full_window": {
+     "count": 74,
+     "density": 0.0021176964151228923,
+     "error": 0.00024617720783428715
+    },
+    "two": {
+     "count": 63,
+     "density": 0.0018029037047667868,
+     "error": 0.00022714451621952067
+    },
+    "two_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "two_block_shifts": {
+     "count": 63,
+     "density": 0.0018029037047667868,
+     "error": 0.00022714451621952067
+    },
+    "three": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "three_total_rule": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "three_block_shifts": {
+     "count": 0,
+     "density": 0.0,
+     "error": 0.0
+    },
+    "sum": 0.0039206001198896796,
+    "sum_error": 0.00033495947352729985
+   }
+  },
+  "skipped_three_hole_groups": [
+   80859,
+   4300800
+  ],
+  "checks": {
+   "formula": 8.673617379884035e-18,
+   "lists": 0,
+   "negative_left": 0
+  }
+ }
+}

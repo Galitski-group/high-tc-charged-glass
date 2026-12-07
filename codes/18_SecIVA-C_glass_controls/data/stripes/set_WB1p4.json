@@ -1,0 +1,16 @@
+{
+ "L": 200,
+ "mode": 0,
+ "nsweeps": 26073,
+ "T0": 0.33,
+ "T1": 0.0001,
+ "table": "tables.bin",
+ "table_md5": "91de5e2524c1562515b3f15eefb0b107",
+ "lam": 0.37,
+ "nu0": 0.42,
+ "xdop": 0.15,
+ "program": "sw_cool 20261126-0125",
+ "core": "sw_core 20261126-0050",
+ "seed0": 1,
+ "nsamp": 128
+}

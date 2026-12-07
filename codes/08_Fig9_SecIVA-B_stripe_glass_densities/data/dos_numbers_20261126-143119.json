@@ -1,0 +1,625 @@
+{
+ "stamp": "20261126-143119",
+ "units": "densities per eV per Cu; energies K unless marked; 1 K = 8.617333e-5 eV",
+ "move_types_counted": "the 20 moves of the draft's list: along1, along2, along3, across_shift0, across_shift1, across_shift2, across_shift3",
+ "sets": {
+  "main": {
+   "label": "pseudopotential",
+   "file_moves": "../results/WB1x/dos_moves_WB1pool_L200_R1024_20261126-031237.npz",
+   "file_hw": "../results/WB1x/dos_hw_WB1pool_L200_R1024_20261126-031237.npz",
+   "samples": 1024,
+   "L": 200,
+   "table": "tables.bin",
+   "table_md5": "47c76fe94c761c3051ce803f00e4422f",
+   "Uh_1_2_3_sites_meV": [
+    117.6767,
+    47.0673,
+    21.6057
+   ],
+   "classical_0.1_to_10K": {
+    "count": 44639,
+    "density": 1.2774574361442,
+    "error": 0.006046293294906877,
+    "density_per_K_per_Cu": 0.00011008276120580807,
+    "count_by_type": [
+     41211,
+     1894,
+     434,
+     205,
+     381,
+     305,
+     209
+    ]
+   },
+   "classical_0.1_to_1K": {
+    "count": 3980,
+    "density": 1.2528749872173006,
+    "error": 0.01985940364068129,
+    "density_per_K_per_Cu": 0.00010796440972222223,
+    "count_by_type": [
+     3700,
+     145,
+     36,
+     15,
+     43,
+     23,
+     18
+    ]
+   },
+   "classical_1_to_10K": {
+    "count": 40659,
+    "density": 1.27991568103689,
+    "error": 0.0063475044408088715,
+    "density_per_K_per_Cu": 0.00011029459635416665,
+    "count_by_type": [
+     37511,
+     1749,
+     398,
+     190,
+     338,
+     282,
+     191
+    ]
+   },
+   "classical_lowest_move_K": {
+    "median": 0.16005778456125178,
+    "smallest": 0.0001333832323882021,
+    "largest": 1.8711627272567055
+   },
+   "moves_of_negative_energy_left": 0,
+   "range_of_moves_0.1_to_10K": {
+    "same_wall_by_distance_1_to_12": [
+     41211,
+     1894,
+     434,
+     185,
+     146,
+     100,
+     120,
+     134,
+     114,
+     132,
+     121,
+     152
+    ],
+    "neighbouring_wall_by_shift_0_to_12": [
+     205,
+     381,
+     305,
+     209,
+     146,
+     178,
+     189,
+     227,
+     205,
+     251,
+     242,
+     247,
+     252
+    ],
+    "second_neighbour_wall_by_shift_0_to_12": [
+     93,
+     193,
+     228,
+     225,
+     193,
+     221,
+     233,
+     212,
+     268,
+     219,
+     248,
+     234,
+     229
+    ],
+    "draft_list": 44639,
+    "same_wall_4_to_12": 1204,
+    "neighbouring_wall_shift_4_to_12": 1937,
+    "second_neighbour_wall": 2796
+   },
+   "quantum_0.1_to_10K": {
+    "tw_0_meV": {
+     "count": 42678,
+     "density": 1.2213384811434433,
+     "error": 0.005911994362321659,
+     "density_per_K_per_Cu": 0.00010524680397727272,
+     "two_site_count": 41546,
+     "two_site_density": 1.1889434494958877,
+     "all_gaps_count": 42889,
+     "all_gaps_density": 1.2273767776784559,
+     "smallest_splitting_K": 0.0001333832323882021,
+     "median_over_samples_of_smallest_splitting_K": 0.16765096890309852
+    },
+    "tw_0.3_meV": {
+     "count": 31180,
+     "density": 0.892294246263943,
+     "error": 0.005053241301981648,
+     "density_per_K_per_Cu": 7.689196654040403e-05,
+     "two_site_count": 29827,
+     "two_site_density": 0.853574742890142,
+     "all_gaps_count": 31215,
+     "all_gaps_density": 0.893295859433258,
+     "smallest_splitting_K": 0.007268201107079859,
+     "median_over_samples_of_smallest_splitting_K": 4.4328216007480865
+    },
+    "tw_1_meV": {
+     "count": 1389,
+     "density": 0.03974973406223915,
+     "error": 0.0010665546280765538,
+     "density_per_K_per_Cu": 3.425366950757575e-06,
+     "two_site_count": 1123,
+     "two_site_density": 0.03213747397544606,
+     "all_gaps_count": 1391,
+     "all_gaps_density": 0.03980696910048572,
+     "smallest_splitting_K": 0.011870707197607999,
+     "median_over_samples_of_smallest_splitting_K": 6.3582879761524564
+    },
+    "tw_3_meV": {
+     "count": 479,
+     "density": 0.013707791660052236,
+     "error": 0.0006263249875021074,
+     "density_per_K_per_Cu": 1.1812460542929292e-06,
+     "two_site_count": 462,
+     "two_site_density": 0.013221293834956436,
+     "all_gaps_count": 479,
+     "all_gaps_density": 0.013707791660052236,
+     "smallest_splitting_K": 0.028285325957085793,
+     "median_over_samples_of_smallest_splitting_K": 12.89888768044105
+    },
+    "tw_10_meV": {
+     "count": 197,
+     "density": 0.005637651267286619,
+     "error": 0.00040166602165477185,
+     "density_per_K_per_Cu": 4.85815183080808e-07,
+     "two_site_count": 156,
+     "two_site_density": 0.004464332983232043,
+     "all_gaps_count": 197,
+     "all_gaps_density": 0.005637651267286619,
+     "smallest_splitting_K": 0.14143462950285285,
+     "median_over_samples_of_smallest_splitting_K": 25.74354186547203
+    },
+    "tw_30_meV": {
+     "count": 82,
+     "density": 0.002346636568109151,
+     "error": 0.00025914265735933414,
+     "density_per_K_per_Cu": 2.0221748737373734e-07,
+     "two_site_count": 14,
+     "two_site_density": 0.0004006452677259526,
+     "all_gaps_count": 82,
+     "all_gaps_density": 0.002346636568109151,
+     "smallest_splitting_K": 0.21995991223386369,
+     "median_over_samples_of_smallest_splitting_K": 43.49969106173042
+    },
+    "tw_61_meV": {
+     "count": 33,
+     "density": 0.0009443781310683168,
+     "error": 0.0001643951313921954,
+     "density_per_K_per_Cu": 8.138020833333332e-08,
+     "two_site_count": 0,
+     "two_site_density": 0.0,
+     "all_gaps_count": 33,
+     "all_gaps_density": 0.0009443781310683168,
+     "smallest_splitting_K": 0.8811972641632209,
+     "median_over_samples_of_smallest_splitting_K": 60.527551141273335
+    }
+   },
+   "chain": {
+    "holes_per_sample": 4200.0,
+    "share_with_one_site": 0.18717354910714284,
+    "mean_sites": 3.761904761904762
+   }
+  },
+  "ref": {
+   "label": "Thomas-Fermi",
+   "file_moves": "../results/WT2x/dos_moves_WT2pool_L200_R1024_20261126-142731.npz",
+   "file_hw": "../results/WT2x/dos_hw_WT2pool_L200_R1024_20261126-142731.npz",
+   "samples": 1024,
+   "L": 200,
+   "table": "tables.bin",
+   "table_md5": "eac7979dde24fd0e8f5625376684f7a1",
+   "Uh_1_2_3_sites_meV": [
+    6.7991,
+    1.0807,
+    0.3426
+   ],
+   "classical_0.1_to_10K": {
+    "count": 196634,
+    "density": 5.6271772552874975,
+    "error": 0.012689990256627044,
+    "density_per_K_per_Cu": 0.00048491260258838375,
+    "count_by_type": [
+     172710,
+     10182,
+     5876,
+     1224,
+     2379,
+     2125,
+     2138
+    ]
+   },
+   "classical_0.1_to_1K": {
+    "count": 19334,
+    "density": 6.086202262024947,
+    "error": 0.0437709047866079,
+    "density_per_K_per_Cu": 0.0005244683159722222,
+    "count_by_type": [
+     17724,
+     784,
+     418,
+     72,
+     119,
+     115,
+     102
+    ]
+   },
+   "classical_1_to_10K": {
+    "count": 177300,
+    "density": 5.581274754613753,
+    "error": 0.013254978714607474,
+    "density_per_K_per_Cu": 0.00048095703125,
+    "count_by_type": [
+     154986,
+     9398,
+     5458,
+     1152,
+     2260,
+     2010,
+     2036
+    ]
+   },
+   "classical_lowest_move_K": {
+    "median": 0.03442719302999396,
+    "smallest": 7.606605615486945e-05,
+    "largest": 0.2768190025818186
+   },
+   "moves_of_negative_energy_left": 0,
+   "range_of_moves_0.1_to_10K": {
+    "same_wall_by_distance_1_to_12": [
+     172710,
+     10182,
+     5876,
+     5055,
+     4746,
+     4702,
+     4748,
+     4707,
+     4814,
+     4880,
+     4902,
+     4927
+    ],
+    "neighbouring_wall_by_shift_0_to_12": [
+     1224,
+     2379,
+     2125,
+     2138,
+     2205,
+     2692,
+     2908,
+     3130,
+     3164,
+     3288,
+     3274,
+     3204,
+     3481
+    ],
+    "second_neighbour_wall_by_shift_0_to_12": [
+     1397,
+     2959,
+     3027,
+     3008,
+     3138,
+     3211,
+     3340,
+     3310,
+     3384,
+     3475,
+     3447,
+     3521,
+     3632
+    ],
+    "draft_list": 196634,
+    "same_wall_4_to_12": 43481,
+    "neighbouring_wall_shift_4_to_12": 27346,
+    "second_neighbour_wall": 40849
+   },
+   "quantum_0.1_to_10K": {
+    "tw_0_meV": {
+     "count": 182782,
+     "density": 5.230767380391791,
+     "error": 0.012234851267498249,
+     "density_per_K_per_Cu": 0.0004507526436237373,
+     "two_site_count": 174257,
+     "two_site_density": 4.986803029865809,
+     "all_gaps_count": 184660,
+     "all_gaps_density": 5.284511081305315,
+     "smallest_splitting_K": 7.606605615486945e-05,
+     "median_over_samples_of_smallest_splitting_K": 0.0358107903516718
+    },
+    "tw_0.3_meV": {
+     "count": 142869,
+     "density": 4.0885563396242235,
+     "error": 0.010816854405778668,
+     "density_per_K_per_Cu": 0.0003523245146780303,
+     "two_site_count": 131106,
+     "two_site_density": 3.751928462177053,
+     "all_gaps_count": 143725,
+     "all_gaps_density": 4.113052935993753,
+     "smallest_splitting_K": 0.0031758779902633046,
+     "median_over_samples_of_smallest_splitting_K": 0.6627354957475173
+    },
+    "tw_1_meV": {
+     "count": 11224,
+     "density": 0.3212030346397209,
+     "error": 0.003031836734763026,
+     "density_per_K_per_Cu": 2.76791351010101e-05,
+     "two_site_count": 9884,
+     "two_site_density": 0.28285555901452253,
+     "all_gaps_count": 11271,
+     "all_gaps_density": 0.32254805803851516,
+     "smallest_splitting_K": 0.0002060792851745433,
+     "median_over_samples_of_smallest_splitting_K": 0.9832611365095602
+    },
+    "tw_3_meV": {
+     "count": 8293,
+     "density": 0.23732508608938035,
+     "error": 0.002606080426540491,
+     "density_per_K_per_Cu": 2.0451092960858583e-05,
+     "two_site_count": 6859,
+     "two_site_density": 0.1962875636665935,
+     "all_gaps_count": 8324,
+     "all_gaps_density": 0.2382122291822021,
+     "smallest_splitting_K": 0.0029063214178515263,
+     "median_over_samples_of_smallest_splitting_K": 1.301910719848643
+    },
+    "tw_10_meV": {
+     "count": 10516,
+     "density": 0.300941831100437,
+     "error": 0.00293465647163554,
+     "density_per_K_per_Cu": 2.5933159722222218e-05,
+     "two_site_count": 1252,
+     "two_site_density": 0.035829133942349475,
+     "all_gaps_count": 10557,
+     "all_gaps_density": 0.3021151493844916,
+     "smallest_splitting_K": 0.00905452212894767,
+     "median_over_samples_of_smallest_splitting_K": 1.8537922705014256
+    },
+    "tw_30_meV": {
+     "count": 1134,
+     "density": 0.032452266685802166,
+     "error": 0.0009636925663689647,
+     "density_per_K_per_Cu": 2.7965198863636365e-06,
+     "two_site_count": 0,
+     "two_site_density": 0.0,
+     "all_gaps_count": 1134,
+     "all_gaps_density": 0.032452266685802166,
+     "smallest_splitting_K": 0.5189781338453616,
+     "median_over_samples_of_smallest_splitting_K": 8.212826385586085
+    },
+    "tw_61_meV": {
+     "count": 71,
+     "density": 0.0020318438577530454,
+     "error": 0.00024113550226951552,
+     "density_per_K_per_Cu": 1.7509075126262623e-07,
+     "two_site_count": 0,
+     "two_site_density": 0.0,
+     "all_gaps_count": 71,
+     "all_gaps_density": 0.0020318438577530454,
+     "smallest_splitting_K": 2.1714904432842594,
+     "median_over_samples_of_smallest_splitting_K": 20.529409143537166
+    }
+   },
+   "chain": {
+    "holes_per_sample": 4200.0,
+    "share_with_one_site": 0.30872860863095236,
+    "mean_sites": 3.761904761904762
+   }
+  },
+  "c0": {
+   "label": "Thomas-Fermi, draft's schedule (WT1 + WT1x)",
+   "file_moves": "../results/WT1x/dos_moves_WT1pool_L200_R1024_20261126-031237.npz",
+   "file_hw": "../results/WT1x/dos_hw_WT1pool_L200_R1024_20261126-031237.npz",
+   "samples": 1024,
+   "L": 200,
+   "table": "tables.bin",
+   "table_md5": "eac7979dde24fd0e8f5625376684f7a1",
+   "Uh_1_2_3_sites_meV": [
+    6.7991,
+    1.0807,
+    0.3426
+   ],
+   "classical_0.1_to_10K": {
+    "count": 196445,
+    "density": 5.6217685441731975,
+    "error": 0.012683890129591298,
+    "density_per_K_per_Cu": 0.0004844465159406565,
+    "count_by_type": [
+     172360,
+     10217,
+     5830,
+     1212,
+     2384,
+     2223,
+     2219
+    ]
+   },
+   "classical_0.1_to_1K": {
+    "count": 19200,
+    "density": 6.044020038837229,
+    "error": 0.04361895745512708,
+    "density_per_K_per_Cu": 0.0005208333333333333,
+    "count_by_type": [
+     17468,
+     856,
+     439,
+     75,
+     128,
+     118,
+     116
+    ]
+   },
+   "classical_1_to_10K": {
+    "count": 177245,
+    "density": 5.5795433947067945,
+    "error": 0.013252922650378892,
+    "density_per_K_per_Cu": 0.0004808078342013888,
+    "count_by_type": [
+     154892,
+     9361,
+     5391,
+     1137,
+     2256,
+     2105,
+     2103
+    ]
+   },
+   "classical_lowest_move_K": {
+    "median": 0.03600150234170683,
+    "smallest": 7.09286729993806e-06,
+    "largest": 0.3371510754160899
+   },
+   "moves_of_negative_energy_left": 0,
+   "range_of_moves_0.1_to_10K": {
+    "same_wall_by_distance_1_to_12": [
+     172360,
+     10217,
+     5830,
+     5074,
+     4721,
+     4911,
+     4729,
+     4767,
+     4912,
+     4896,
+     4832,
+     5087
+    ],
+    "neighbouring_wall_by_shift_0_to_12": [
+     1212,
+     2384,
+     2223,
+     2219,
+     2296,
+     2775,
+     2958,
+     2970,
+     3230,
+     3304,
+     3233,
+     3349,
+     3499
+    ],
+    "second_neighbour_wall_by_shift_0_to_12": [
+     1501,
+     2880,
+     3007,
+     3048,
+     3162,
+     3198,
+     3278,
+     3404,
+     3362,
+     3360,
+     3527,
+     3599,
+     3479
+    ],
+    "draft_list": 196445,
+    "same_wall_4_to_12": 43929,
+    "neighbouring_wall_shift_4_to_12": 27614,
+    "second_neighbour_wall": 40805
+   },
+   "quantum_0.1_to_10K": {
+    "tw_0_meV": {
+     "count": 182494,
+     "density": 5.222525534884285,
+     "error": 0.01222520856126313,
+     "density_per_K_per_Cu": 0.00045004241635101004,
+     "two_site_count": 174144,
+     "two_site_density": 4.983569250204878,
+     "all_gaps_count": 184370,
+     "all_gaps_density": 5.276212000759563,
+     "smallest_splitting_K": 7.09286729993806e-06,
+     "median_over_samples_of_smallest_splitting_K": 0.03721787935686178
+    },
+    "tw_0.3_meV": {
+     "count": 142667,
+     "density": 4.0827756007613205,
+     "error": 0.010809204819544201,
+     "density_per_K_per_Cu": 0.0003518263691603535,
+     "two_site_count": 131101,
+     "two_site_density": 3.751785374581437,
+     "all_gaps_count": 143517,
+     "all_gaps_density": 4.1071004920161105,
+     "smallest_splitting_K": 0.00018304285112320405,
+     "median_over_samples_of_smallest_splitting_K": 0.6523809283777163
+    },
+    "tw_1_meV": {
+     "count": 11363,
+     "density": 0.3251808697978571,
+     "error": 0.0030505523696481196,
+     "density_per_K_per_Cu": 2.8021918402777773e-05,
+     "two_site_count": 10001,
+     "two_site_density": 0.28620380875194656,
+     "all_gaps_count": 11404,
+     "all_gaps_density": 0.3263541880819117,
+     "smallest_splitting_K": 0.002105790340022733,
+     "median_over_samples_of_smallest_splitting_K": 1.0258753760881627
+    },
+    "tw_3_meV": {
+     "count": 8423,
+     "density": 0.24104536357540707,
+     "error": 0.0026264272884848256,
+     "density_per_K_per_Cu": 2.0771681660353534e-05,
+     "two_site_count": 6961,
+     "two_site_density": 0.1992065506171683,
+     "all_gaps_count": 8460,
+     "all_gaps_density": 0.2421042117829685,
+     "smallest_splitting_K": 0.005826892613741479,
+     "median_over_samples_of_smallest_splitting_K": 1.2136582272316785
+    },
+    "tw_10_meV": {
+     "count": 10561,
+     "density": 0.3022296194609847,
+     "error": 0.002940928750335015,
+     "density_per_K_per_Cu": 2.6044132733585855e-05,
+     "two_site_count": 1251,
+     "two_site_density": 0.035800516423226195,
+     "all_gaps_count": 10600,
+     "all_gaps_density": 0.3033457027067927,
+     "smallest_splitting_K": 0.02387045226964932,
+     "median_over_samples_of_smallest_splitting_K": 1.8273003898670686
+    },
+    "tw_30_meV": {
+     "count": 1150,
+     "density": 0.03291014699177468,
+     "error": 0.0009704672899624924,
+     "density_per_K_per_Cu": 2.8359769570707067e-06,
+     "two_site_count": 0,
+     "two_site_density": 0.0,
+     "all_gaps_count": 1150,
+     "all_gaps_density": 0.03291014699177468,
+     "smallest_splitting_K": 0.7644283662808403,
+     "median_over_samples_of_smallest_splitting_K": 8.093830598661123
+    },
+    "tw_61_meV": {
+     "count": 76,
+     "density": 0.002174931453369457,
+     "error": 0.00024948174774646074,
+     "density_per_K_per_Cu": 1.8742108585858585e-07,
+     "two_site_count": 0,
+     "two_site_density": 0.0,
+     "all_gaps_count": 76,
+     "all_gaps_density": 0.002174931453369457,
+     "smallest_splitting_K": 2.2373220935731797,
+     "median_over_samples_of_smallest_splitting_K": 20.295262341441884
+    }
+   },
+   "chain": {
+    "holes_per_sample": 4200.0,
+    "share_with_one_site": 0.30886858258928573,
+    "mean_sites": 3.761904761904762
+   }
+  }
+ }
+}

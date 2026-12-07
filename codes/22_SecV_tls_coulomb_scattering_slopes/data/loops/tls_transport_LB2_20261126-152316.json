@@ -1,0 +1,156 @@
+{
+ "stamp": "20261126-152316",
+ "folder": "loops/results/LB2",
+ "ktable": "transport/ktables/ktable_T_M1000_20261126-013522.npz",
+ "column": "exclswitch_tr_all",
+ "N_F_per_eV_per_Cu": 4.5,
+ "samples": 128,
+ "k_B_eV_per_K": 8.617333262e-05,
+ "hops": {
+  "0.0003": {
+   "hop_eV": 0.0003,
+   "N_Cu_total": 5120000.0,
+   "systems_listed_class_of_record": 12154,
+   "systems_0.1_to_10_K": 1655,
+   "n0_counted_per_eV_per_Cu": 0.3788959416723671,
+   "n0_error": 0.009757919094025914,
+   "g_rms_meV_in_window": 24.55791691614585,
+   "g_rms_error_meV": 0.40192773874302073,
+   "g_rms_two_site_form_meV": 24.56994063253986,
+   "mean_(Delta/E)^2_in_window": 0.3057420236255204,
+   "alpha_exact_sum_at_0.1_1_10_K": [
+    0.004990992909911074,
+    0.004792695022325804,
+    0.003422457428550465
+   ],
+   "alpha_1K_error": 0.000400633240339289,
+   "alpha_phenomenological_(pi^3/2)N_F_n0_g2": 0.015941718691148674,
+   "rate_K_at_0.1_1_10_K": [
+    0.00038990290355299205,
+    0.0035976561490603525,
+    0.08841193471416833
+   ]
+  },
+  "0.001": {
+   "hop_eV": 0.001,
+   "N_Cu_total": 5120000.0,
+   "systems_listed_class_of_record": 11204,
+   "systems_0.1_to_10_K": 806,
+   "n0_counted_per_eV_per_Cu": 0.18452575769663318,
+   "n0_error": 0.006134637689979749,
+   "g_rms_meV_in_window": 15.581493525990764,
+   "g_rms_error_meV": 0.9754335969878447,
+   "g_rms_two_site_form_meV": 16.136442891506103,
+   "mean_(Delta/E)^2_in_window": 0.06682325131461464,
+   "alpha_exact_sum_at_0.1_1_10_K": [
+    0.001161931587646279,
+    0.003254072153423901,
+    0.015623831729666183
+   ],
+   "alpha_1K_error": 0.0005796255464019466,
+   "alpha_phenomenological_(pi^3/2)N_F_n0_g2": 0.0031254121823269033,
+   "rate_K_at_0.1_1_10_K": [
+    0.0001117230862801323,
+    0.002271389157795684,
+    0.10261466015429659
+   ]
+  },
+  "0.003": {
+   "hop_eV": 0.003,
+   "N_Cu_total": 5120000.0,
+   "systems_listed_class_of_record": 6135,
+   "systems_0.1_to_10_K": 677,
+   "n0_counted_per_eV_per_Cu": 0.15499247885933085,
+   "n0_error": 0.005927977964820774,
+   "g_rms_meV_in_window": 14.762536636327445,
+   "g_rms_error_meV": 1.0040178516882483,
+   "g_rms_two_site_form_meV": 17.52075206148835,
+   "mean_(Delta/E)^2_in_window": 0.09753360159338882,
+   "alpha_exact_sum_at_0.1_1_10_K": [
+    0.002808583415522429,
+    0.001905923307815518,
+    0.0033930997245928017
+   ],
+   "alpha_1K_error": 0.0003876619988861866,
+   "alpha_phenomenological_(pi^3/2)N_F_n0_g2": 0.002356485312321757,
+   "rate_K_at_0.1_1_10_K": [
+    0.00017111059549915382,
+    0.0016438281815028286,
+    0.03040581019551612
+   ]
+  },
+  "0.01": {
+   "hop_eV": 0.01,
+   "N_Cu_total": 5120000.0,
+   "systems_listed_class_of_record": 2770,
+   "systems_0.1_to_10_K": 427,
+   "n0_counted_per_eV_per_Cu": 0.09775744235293098,
+   "n0_error": 0.004810704727023071,
+   "g_rms_meV_in_window": 17.282920932908276,
+   "g_rms_error_meV": 1.8134633300382497,
+   "g_rms_two_site_form_meV": 19.05140385357786,
+   "mean_(Delta/E)^2_in_window": 0.061813075386930566,
+   "alpha_exact_sum_at_0.1_1_10_K": [
+    0.005145124756915051,
+    0.0014365706511578296,
+    0.0018951970562283479
+   ],
+   "alpha_1K_error": 0.0004346274950104379,
+   "alpha_phenomenological_(pi^3/2)N_F_n0_g2": 0.002037118312897294,
+   "rate_K_at_0.1_1_10_K": [
+    0.000844219795090689,
+    0.0021555268117218486,
+    0.01972815914352774
+   ]
+  },
+  "0.03": {
+   "hop_eV": 0.03,
+   "N_Cu_total": 5119906.666666666,
+   "systems_listed_class_of_record": 2576,
+   "systems_0.1_to_10_K": 471,
+   "n0_counted_per_eV_per_Cu": 0.10783277447967547,
+   "n0_error": 0.005256758363378249,
+   "g_rms_meV_in_window": 23.710240805883235,
+   "g_rms_error_meV": 1.746573101344846,
+   "g_rms_two_site_form_meV": 28.37582221572028,
+   "mean_(Delta/E)^2_in_window": 0.08407470346400717,
+   "alpha_exact_sum_at_0.1_1_10_K": [
+    0.004844868073896665,
+    0.004779541735326807,
+    0.0029757814119124996
+   ],
+   "alpha_1K_error": 0.0009460977676543876,
+   "alpha_phenomenological_(pi^3/2)N_F_n0_g2": 0.004229167102310691,
+   "rate_K_at_0.1_1_10_K": [
+    0.0004091220312235736,
+    0.003671589108716916,
+    0.037015099334262516
+   ]
+  },
+  "0.061": {
+   "hop_eV": 0.061,
+   "N_Cu_total": 5119880.0,
+   "systems_listed_class_of_record": 3691,
+   "systems_0.1_to_10_K": 688,
+   "n0_counted_per_eV_per_Cu": 0.1575145122119924,
+   "n0_error": 0.005752042842063793,
+   "g_rms_meV_in_window": 23.929450471950148,
+   "g_rms_error_meV": 1.4089685519517006,
+   "g_rms_two_site_form_meV": 31.697150359557572,
+   "mean_(Delta/E)^2_in_window": 0.09169994626710647,
+   "alpha_exact_sum_at_0.1_1_10_K": [
+    0.005758237762252783,
+    0.00583977212244604,
+    0.004739300712849
+   ],
+   "alpha_1K_error": 0.0010077050526727022,
+   "alpha_phenomenological_(pi^3/2)N_F_n0_g2": 0.006292426618393523,
+   "rate_K_at_0.1_1_10_K": [
+    0.0002621394320175517,
+    0.005877537268783534,
+    0.05815303361149725
+   ]
+  }
+ },
+ "seconds": 0.5483463749988005
+}

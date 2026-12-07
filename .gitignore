@@ -1,0 +1,20 @@
+# Files written by the scripts of this repository. Every script writes into a
+# folder output/ beside its src/ folder. The stored data and figures are in
+# data/ and figures/ and are never overwritten.
+output/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Compiled programs
+*.o
+
+# Local Python environments
+.venv/
+venv/
+
+# Operating system and editor files
+.DS_Store
+*~

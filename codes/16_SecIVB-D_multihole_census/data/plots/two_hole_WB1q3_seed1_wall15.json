@@ -1,0 +1,259 @@
+{
+  "source_state": "results/WB1q3/s0001.npz",
+  "source_list": "results/WB1q3/multi3/m0001.npz",
+  "source_table": "results/WB1q3/tables.bin",
+  "table_md5": "47c76fe94c761c3051ce803f00e4422f",
+  "source_row_zero_based": 1067,
+  "source_record": {
+    "n": 2.0,
+    "tw_index": 1.0,
+    "E_eV": 0.0005296154132120753,
+    "d0_eV": 0.00022269000635766068,
+    "asym_eV": 0.0004805222648121753,
+    "m": 1.984724186518986,
+    "Y01": 0.41750936854631404,
+    "wall": 15.0,
+    "yL": 60.0,
+    "M": 9.0,
+    "dim": 36.0,
+    "sA1": 3.0,
+    "sA2": 5.0,
+    "sA3": -1.0,
+    "shift1": -0.9931922809166829,
+    "shift2": -0.9927078586745495,
+    "shift3": 0.0,
+    "wA0": 0.9448973313823577,
+    "E0_eV": -0.0001622688156748471,
+    "rho_ptr": 7436.0,
+    "dY0": -0.09881633609852791,
+    "p_a": 0.9536520773610477,
+    "mk1": 0.9928057689150624,
+    "mk2": 0.9923152561894824,
+    "mk3": -1.0
+  },
+  "model": "Two ordered hard-core holes on one wall, frozen environment; exact 36-state diagonalization",
+  "set": "WB1q3",
+  "seed": 1,
+  "L": 200,
+  "wall": 15,
+  "x_Cu": 60,
+  "segment_y": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "fixed_boundary_y": [
+    60,
+    70
+  ],
+  "annealed_holes_y": [
+    64,
+    66
+  ],
+  "t_w_meV": 1.0,
+  "E_meV": 0.5296154132120405,
+  "E_K": 6.145931847034814,
+  "d0_meV": 0.22269000635765646,
+  "effective_bias_meV": 0.4805222648121389,
+  "next_gap_E2_minus_E1_meV": 12.078390576905488,
+  "third_level_isolation_ratio": 22.805964999492375,
+  "per_hole_moved_charge": [
+    0.992805768915061,
+    0.9923152561894815
+  ],
+  "total_moved_charge": 1.9847241865189835,
+  "per_hole_mean_shift_a": [
+    -0.993192280916684,
+    -0.9927078586745535
+  ],
+  "well_A_dominant_configurations": [
+    {
+      "y_positions": [
+        64,
+        66
+      ],
+      "weight": 0.9924507675663105
+    },
+    {
+      "y_positions": [
+        63,
+        66
+      ],
+      "weight": 0.006265974597910705
+    },
+    {
+      "y_positions": [
+        64,
+        65
+      ],
+      "weight": 0.0008738131797896143
+    },
+    {
+      "y_positions": [
+        65,
+        66
+      ],
+      "weight": 0.00019921304721252776
+    },
+    {
+      "y_positions": [
+        64,
+        67
+      ],
+      "weight": 0.00019474943894676628
+    }
+  ],
+  "well_B_dominant_configurations": [
+    {
+      "y_positions": [
+        63,
+        65
+      ],
+      "weight": 0.9919194569187714
+    },
+    {
+      "y_positions": [
+        63,
+        66
+      ],
+      "weight": 0.006781620165452211
+    },
+    {
+      "y_positions": [
+        64,
+        65
+      ],
+      "weight": 0.0008990656445743172
+    },
+    {
+      "y_positions": [
+        63,
+        64
+      ],
+      "weight": 0.00019747347641397634
+    },
+    {
+      "y_positions": [
+        62,
+        65
+      ],
+      "weight": 0.00018681024815972932
+    }
+  ],
+  "well_A_per_hole_mean_y": [
+    63.99391729659293,
+    65.99930813528589
+  ],
+  "well_B_per_hole_mean_y": [
+    63.000725015676245,
+    65.00660027661134
+  ],
+  "classical_dominant_B_minus_A_meV": 0.4838403094066246,
+  "one_hole_partial_moves": [
+    {
+      "moved_hole_index": 1,
+      "y_positions": [
+        63,
+        66
+      ],
+      "energy_above_dominant_A_meV": 12.306875253127735
+    },
+    {
+      "moved_hole_index": 2,
+      "y_positions": [
+        64,
+        65
+      ],
+      "energy_above_dominant_A_meV": 33.3247718677826
+    }
+  ],
+  "profiles": {
+    "well_A_hole1": [
+      2.3986189472341362e-11,
+      6.438861315852462e-07,
+      0.006280712735332439,
+      0.993519346184072,
+      0.00019929716846924208,
+      2.008398812901965e-12,
+      5.474182000355365e-21,
+      3.2511677092519334e-30,
+      0.0
+    ],
+    "well_A_hole2": [
+      0.0,
+      1.4030438507558237e-25,
+      7.747959822913895e-17,
+      5.482619863866992e-09,
+      0.0008876344791358769,
+      0.9989165953768582,
+      0.0001957485930578873,
+      1.606777544644502e-08,
+      5.523780197289964e-13
+    ],
+    "well_B_hole1": [
+      1.079893735258912e-08,
+      0.00018784285532887898,
+      0.9988992719062446,
+      0.0009128687495228479,
+      5.6899650879528874e-09,
+      8.87011684200646e-17,
+      3.1952869191359275e-25,
+      2.2378542880814017e-34,
+      0.0
+    ],
+    "well_B_hole2": [
+      0.0,
+      2.6726722039171035e-21,
+      1.847675511799724e-12,
+      0.00019755258967463077,
+      0.9930053435597144,
+      0.006796378528866743,
+      7.252838430727694e-07,
+      3.60514112513753e-11,
+      8.589851342086517e-16
+    ],
+    "rho01": [
+      -2.2467272595554177e-09,
+      -3.931486900030581e-05,
+      -0.21124086440073525,
+      0.2111967292496134,
+      -0.20598190333693597,
+      0.20602429921013743,
+      4.1052990635185576e-05,
+      3.402895662856477e-09,
+      1.176336650240596e-13
+    ],
+    "drho": [
+      9.793370966909953e-09,
+      0.00016988474530092886,
+      0.8982385648127508,
+      -0.898048426373746,
+      0.9023412475031553,
+      -0.9025243685028971,
+      -0.000176897461843761,
+      -1.4515594690571723e-08,
+      -4.988349463281817e-13
+    ]
+  },
+  "checks": {
+    "gap_abs_error_eV": 3.480288973678469e-17,
+    "d0_abs_error_eV": 4.228388472693467e-18,
+    "bias_abs_error_eV": 3.642919299551295e-17,
+    "moved_charge_max_abs_error": 1.4432899320127035e-15,
+    "mean_shift_max_abs_error": 3.9968028886505635e-15,
+    "saved_rho01_error_allow_global_sign": 9.18709552877317e-15,
+    "saved_drho_error": 1.0436096431476471e-14
+  },
+  "plot_notes": [
+    "The saved q_sA is the annealed reference configuration, not generally the center of a quantum well.",
+    "The saved q_shift contains differences of per-hole mean positions, not literal integer displacements.",
+    "Saved q_rho has total transition and eigenstate-density-difference profiles; it does not store individual well-state profiles. Those are reconstructed here from this single tiny matrix.",
+    "Label this a selected representative excitation; its existence does not establish spectral flatness or a transport coefficient."
+  ]
+}

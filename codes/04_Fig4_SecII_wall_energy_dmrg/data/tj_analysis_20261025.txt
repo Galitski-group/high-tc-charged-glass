@@ -1,0 +1,43 @@
+68 tasks; done 68; reached chi 3000: 64; early stop: 7
+
+sector  Nh       E_best      err       dw   chi  spread(starts, core sz)  best task
+anti     0    -29.01885  2.1e-06  9.5e-09  2000                   0.0000  tj_box12x6_anti_Nh0_s+0_step+0_seed1
+in       0    -29.75169  7.3e-07  2.1e-09  1000                   0.0000  tj_box12x6_in_Nh0_s+0_seed2
+anti     1    -31.20334  8.3e-05  6.2e-07  3000                   0.0000  tj_box12x6_anti_Nh1_s+1_step+1_seed1
+in       1    -31.71873  1.0e-05  9.1e-08  3000                   0.0001  tj_box12x6_in_Nh1_s+1_seed1
+anti     2    -33.40542  7.0e-04  4.1e-06  3000                   0.0000  tj_box12x6_anti_Nh2_s+0_step+0_bias
+in       2    -33.70278  8.2e-04  5.6e-06  3000                   0.0000  tj_box12x6_in_Nh2_s+0_bias
+anti     3    -35.48257  2.0e-03  8.5e-06  3000                   0.0001  tj_box12x6_anti_Nh3_s+1_step+1_bias
+in       3    -35.57907  5.3e-03  2.3e-05  3000                   0.0006  tj_box12x6_in_Nh3_s+1_bias
+anti     4    -37.50977  3.0e-03  1.2e-05  3000                   0.0000  tj_box12x6_anti_Nh4_s+0_step+0_bias
+in       4    -37.48428  3.2e-02  9.5e-05  3000                   0.0162  tj_box12x6_in_Nh4_s+0_seed2
+anti     5    -39.34881  6.2e-03  1.8e-05  3000                   0.0005  tj_box12x6_anti_Nh5_s+1_step+1_seed2
+in       5    -39.28319  3.7e-02  1.0e-04  3000                   0.0276  tj_box12x6_in_Nh5_s+1_seed2
+anti     6    -41.12372  8.8e-03  2.5e-05  3000                   0.0006  tj_box12x6_anti_Nh6_s+0_step+0_seed2
+in       6    -41.08742  4.8e-02  1.1e-04  3000                   0.0279  tj_box12x6_in_Nh6_s+0_seed1
+anti     7    -42.76298  4.7e-02  6.6e-05  3000                   0.0063  tj_box12x6_anti_Nh7_s-1_step+1_bias
+in       7    -42.81683  6.9e-02  1.2e-04  3000                   0.0112  tj_box12x6_in_Nh7_s+1_bias
+
+f(N_h) = [E_anti - E_in] / 12  (t1 = 1)
+  N_h=0  nu=0.000  f=+0.06107 +- 0.00000   E_anti-E_in = +0.7328
+  N_h=1  nu=0.083  f=+0.04295 +- 0.00001   E_anti-E_in = +0.5154
+  N_h=2  nu=0.167  f=+0.02478 +- 0.00009   E_anti-E_in = +0.2974
+  N_h=3  nu=0.250  f=+0.00804 +- 0.00047   E_anti-E_in = +0.0965
+  N_h=4  nu=0.333  f=-0.00212 +- 0.00270   E_anti-E_in = -0.0255
+  N_h=5  nu=0.417  f=-0.00547 +- 0.00310   E_anti-E_in = -0.0656
+  N_h=6  nu=0.500  f=-0.00303 +- 0.00406   E_anti-E_in = -0.0363
+  N_h=7  nu=0.583  f=+0.00449 +- 0.00695   E_anti-E_in = +0.0538
+first zero between N_h=3 and 4: nu_c = 0.3159
+
+row profiles of the lowest anti states (rows 0..5; wall rows 2,3 for even N_h, 2|3 -> 3|4 step for odd):
+  N_h=0: holes/row -0.00 -0.00 -0.00 -0.00 -0.00 -0.00 | stag m/row +0.38 +0.26 +0.12 -0.12 -0.26 -0.38
+  N_h=1: holes/row 0.02 0.13 0.24 0.41 0.16 0.04 | stag m/row +0.39 +0.29 +0.18 -0.04 -0.27 -0.37
+  N_h=2: holes/row 0.06 0.27 0.68 0.68 0.27 0.06 | stag m/row +0.39 +0.30 +0.15 -0.15 -0.30 -0.39
+  N_h=3: holes/row 0.07 0.33 0.87 1.15 0.48 0.10 | stag m/row +0.40 +0.32 +0.21 -0.07 -0.30 -0.39
+  N_h=4: holes/row 0.12 0.54 1.35 1.35 0.54 0.12 | stag m/row +0.40 +0.32 +0.16 -0.16 -0.32 -0.40
+  N_h=5: holes/row 0.14 0.62 1.48 1.73 0.84 0.19 | stag m/row +0.40 +0.32 +0.19 -0.08 -0.30 -0.40
+  N_h=6: holes/row 0.22 0.89 1.89 1.89 0.89 0.22 | stag m/row +0.40 +0.31 +0.14 -0.14 -0.31 -0.40
+  N_h=7: holes/row 0.33 1.21 1.83 1.99 1.30 0.34 | stag m/row +0.40 +0.27 +0.14 -0.07 -0.26 -0.40
+  in N_h=0: stag m/row +0.42 +0.38 +0.37 +0.37 +0.38 +0.42
+  in N_h=1: stag m/row +0.41 +0.34 +0.35 +0.30 +0.36 +0.40
+  in N_h=4: stag m/row +0.39 +0.28 +0.18 +0.18 +0.28 +0.39

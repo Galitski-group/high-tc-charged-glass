@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these programs or data, please cite the paper given under preferred-citation."
+title: "Programs and data for the paper: Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors"
+type: software
+authors:
+  - family-names: Galitski
+    given-names: Victor
+    affiliation: "Joint Quantum Institute, Department of Physics, University of Maryland, College Park, MD 20742, USA"
+license: MIT
+keywords:
+  - cuprates
+  - strange metal
+  - two-level systems
+  - charged domain walls
+  - Coulomb glass
+  - linear-in-T resistivity
+preferred-citation:
+  type: unpublished
+  title: "Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors"
+  authors:
+    - family-names: Galitski
+      given-names: Victor
+      affiliation: "Joint Quantum Institute, Department of Physics, University of Maryland, College Park, MD 20742, USA"
+  year: 2026

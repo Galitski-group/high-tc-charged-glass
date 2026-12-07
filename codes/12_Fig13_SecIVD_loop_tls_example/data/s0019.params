@@ -1,0 +1,11 @@
+seed 19
+nsweeps 100000
+Thi 0.15
+Tlo 0.0001
+xloc 0.5
+ptransfer 0.1
+qtransfer 1
+ckpt_every 5000
+L 200
+nSr 6000
+Nh 3000

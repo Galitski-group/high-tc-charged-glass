@@ -1,0 +1,4 @@
+WB1: 1024 realizations, 1695439 listed pairs
+WT1: 1024 realizations, 5510418 listed pairs
+LB2: 128 realizations, 1083492 listed groups, last pass of the realizations: {'LB2q3': 55, 'LB2q2': 70, 'LB2q1': 3}
+LT2: 128 realizations, 3885200 listed groups, last pass of the realizations: {'LT2': 128}

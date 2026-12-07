@@ -1,0 +1,56 @@
+{
+  "alpha_four_decades_one_species": 1.071578682490289,
+  "threshold_w_over_kBT": {
+    "0.9": 5.875571486471846,
+    "0.95": 9.055718284249549,
+    "0.99": 21.783968911712655
+  },
+  "width_meV_for_90_percent_at_20K": 10.126351520896915,
+  "crossover": {
+    "1": {
+      "local_fraction": 0.43410243533791265,
+      "rate_fraction": 0.6790252784024968
+    },
+    "3": {
+      "local_fraction": 0.7606609479506548,
+      "rate_fraction": 0.8970105581733354
+    },
+    "5": {
+      "local_fraction": 0.873649745725984,
+      "rate_fraction": 0.9510329675802051
+    },
+    "10": {
+      "local_fraction": 0.9578421667567771,
+      "rate_fraction": 0.9851018604129534
+    }
+  },
+  "ideal_abs_h_below_quarter": 0.15595826075473865,
+  "quench_sampling": {
+    "64": {
+      "independent_signs": {
+        "median_abs_field": 0.9985521562757234,
+        "fraction_below_quarter": 0.1576171875,
+        "standard_error_over_boxes": 0.003077487664573581
+      },
+      "one_flip_stable": {
+        "median_abs_field": 1.3481131418465355,
+        "fraction_below_quarter": 0.0904296875,
+        "standard_error_over_boxes": 0.002263903984469953
+      }
+    },
+    "144": {
+      "independent_signs": {
+        "median_abs_field": 1.0115592292233058,
+        "fraction_below_quarter": 0.15535300925925927,
+        "standard_error_over_boxes": 0.0019463831197860438
+      },
+      "one_flip_stable": {
+        "median_abs_field": 1.349944897010309,
+        "fraction_below_quarter": 0.09076967592592593,
+        "standard_error_over_boxes": 0.0015716062304130004
+      }
+    }
+  },
+  "toy_box_count_each": 240,
+  "AG_Tc_ratio_alpha_1": 0.7071708877544958
+}
